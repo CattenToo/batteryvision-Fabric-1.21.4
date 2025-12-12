@@ -1,0 +1,17 @@
+{
+  "power_on": {
+    "sounds": [
+      { "name": "batteryvision:power_on" }
+    ]
+  },
+  "power_off": {
+    "sounds": [
+      { "name": "batteryvision:power_off" }
+    ]
+  },
+  "soft_off": {
+    "sounds": [
+      { "name": "batteryvision:soft_off" }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "arnett.batteryvision.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ChatSuppressMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
